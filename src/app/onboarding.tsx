@@ -93,7 +93,7 @@ export default function OnboardingScreen() {
         {/* Primary CTA Button */}
         <TouchableOpacity
           activeOpacity={0.85}
-          onPress={() => router.back()}
+          onPress={() => router.push("/sign-up")}
           className="relative h-[58px] w-full flex-row items-center justify-center rounded-2xl bg-lingua-deep-purple shadow-[0_6px_18px_rgba(91,59,246,0.28)]"
         >
           <Text className="font-poppins-semibold text-[17px] text-white">
